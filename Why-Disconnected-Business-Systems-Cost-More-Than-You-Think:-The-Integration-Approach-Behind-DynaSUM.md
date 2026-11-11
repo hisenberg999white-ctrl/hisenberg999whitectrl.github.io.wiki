@@ -2,7 +2,7 @@ Why Enterprise Application Integration Matters More Than Ever
 
 Businesses rarely operate through a single software platform. Finance teams use accounting applications, sales teams depend on customer relationship management (CRM) systems, operations rely on enterprise resource planning (ERP) software, and managers use separate tools for reporting. When these applications cannot exchange information reliably, employees spend time moving data between systems instead of acting on it. Enterprise application integration addresses this problem by connecting applications, data, and workflows into a coordinated operating environment. DynaSUM maps these dependencies.
 
-For organizations reviewing their technology architecture, DynaSUM approaches integration as a business requirement rather than simply a technical exercise. [DynaSUM](https://dynasum.com/)starts with the operating context, prioritizing meaningful connections that make essential information available to the right people and processes with appropriate controls and dependable data flows.
+For organizations reviewing their technology architecture, DynaSUM approaches integration as a business requirement rather than simply a technical exercise. [DynaSUM](https://dynasum.com/) starts with the operating context, prioritizing meaningful connections that make essential information available to the right people and processes with appropriate controls and dependable data flows.
 
 What Enterprise Application Integration Actually Means
 
